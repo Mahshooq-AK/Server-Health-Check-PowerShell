@@ -1,5 +1,7 @@
 # Server Health Check (PowerShell)
 
+> **New to this?** Read the [step-by-step PDF guide](Server-Health-Check-PowerShell-Guide.pdf). It is written for beginners.
+
 Read-only health check for Windows servers. It writes one HTML report covering uptime, pending reboot, CPU, memory, disks, automatic services that are not running, and recent System log errors.
 
 ## Why this exists
